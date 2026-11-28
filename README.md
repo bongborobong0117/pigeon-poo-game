@@ -7,3 +7,4 @@
 ## 지원 기기
 *키보드와 마우스만 있으면 모두 가능입니다.* 터치는 못합니다.
 ## 링크
+[게임 플레이](https://bongborobong0117.github.io/pigeon-poo-game/)
